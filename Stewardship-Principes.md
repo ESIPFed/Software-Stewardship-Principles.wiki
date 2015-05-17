@@ -1,4 +1,1 @@
-On-going work will be documented in this wiki, and conversations can happen in the [issues](https://github.com/ESIPFed/SoftwareStewarshipPrinciples/issues) forum. 
-
-- [Principles]()
-- [Related projects](https://github.com/ESIPFed/SoftwareStewarshipPrinciples/wiki/Related-projects)
+d
