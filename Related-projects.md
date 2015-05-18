@@ -22,3 +22,4 @@ An earthcube sub-award for stewarding software in geosciences.
 ##### Loosely related works
 
 - Software architecture stewardship [link](http://mozaicworks.com/blog/software-architecture-stewardship/)
+- RDA Data citation for Evolving data [link]( https://rd-alliance.org/sites/default/files/RDA-DC-Recommendations_150508_1.pdf)
