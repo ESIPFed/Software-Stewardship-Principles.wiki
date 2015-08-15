@@ -6,3 +6,20 @@ On-going work will be documented in this wiki, and conversations can happen in t
 Summer meeting 2015 activity. 
 
 - [Planning doc](https://docs.google.com/document/d/1YOyuEPvjoW3YnhTgmn9l6rtZJekjhXAUt4WqdCXT9xY/edit?usp=sharing)
+- Notes cleaned up for [planning doc](https://docs.google.com/document/d/1YOyuEPvjoW3YnhTgmn9l6rtZJekjhXAUt4WqdCXT9xY/edit#)
+
+**Meeting Dates**
+
+All calls start at 3pm EST.
+
+**August 21st** 
+- Go over document structure, assign members (volunteers?!) to each setion
+
+**September 18th** 
+- first draft of each section
+
+**October 16th** 
+- second document fully prepared, discussion about any lingering topics. Posted for public comment
+
+**November 20th** 
+- Aggregate, and incorporate any changes... get document ready for winter meeting.
