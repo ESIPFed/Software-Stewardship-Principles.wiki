@@ -1,13 +1,12 @@
-On-going work will be documented in this wiki, and conversations can happen in the [issues](https://github.com/ESIPFed/SoftwareStewarshipPrinciples/issues) forum. 
+Our on-going work on developing a set of software stewardship principles will be documented in this wiki, and conversations can happen in the [issues](https://github.com/ESIPFed/SoftwareStewarshipPrinciples/issues) forum. 
 
 - [Principles](https://github.com/ESIPFed/SoftwareStewarshipPrinciples/wiki/Stewardship-Principes)
 - [Related projects](https://github.com/ESIPFed/SoftwareStewarshipPrinciples/wiki/Related-projects)
 
-Summer meeting 2015 activity. 
+**Summer meeting 2015 activity.** 
 
 - [Planning doc](https://docs.google.com/document/d/1YOyuEPvjoW3YnhTgmn9l6rtZJekjhXAUt4WqdCXT9xY/edit?usp=sharing)
-- Notes cleaned up for [planning doc](https://docs.google.com/document/d/1YOyuEPvjoW3YnhTgmn9l6rtZJekjhXAUt4WqdCXT9xY/edit#)
-
+- See the notes (which have been organized and cleaned up from our [conversation in Asilomar](https://docs.google.com/document/d/1YOyuEPvjoW3YnhTgmn9l6rtZJekjhXAUt4WqdCXT9xY/edit#)
 
 ## Upcoming Meeting Dates
 
