@@ -8,12 +8,13 @@ Summer meeting 2015 activity.
 - [Planning doc](https://docs.google.com/document/d/1YOyuEPvjoW3YnhTgmn9l6rtZJekjhXAUt4WqdCXT9xY/edit?usp=sharing)
 - Notes cleaned up for [planning doc](https://docs.google.com/document/d/1YOyuEPvjoW3YnhTgmn9l6rtZJekjhXAUt4WqdCXT9xY/edit#)
 
-**Meeting Dates**
 
-All calls start at 3pm EST.
+## Upcoming Meeting Dates
+
+All calls start at 3pm EST. Below is a suggested schedule for competing the software principles document. 
 
 **August 21st** 
-- Go over document structure, assign members (volunteers?!) to each setion
+- Go over document structure, assign members (volunteers?!) to each section
 
 **September 18th** 
 - first draft of each section
